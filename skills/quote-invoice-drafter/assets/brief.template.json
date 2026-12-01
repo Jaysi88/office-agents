@@ -1,0 +1,22 @@
+{
+  "type": "quote",
+  "number": "",
+  "issue_date": "YYYY-MM-DD",
+  "currency": "USD",
+  "valid_days": 14,
+  "due_days": null,
+  "client_name": "",
+  "client_address": "",
+  "reference": "",
+  "tax_rate_percent": null,
+  "discount": null,
+  "notes": "",
+  "lines": [
+    {
+      "description": "",
+      "qty": "1",
+      "unit_price": "",
+      "currency": "USD"
+    }
+  ]
+}

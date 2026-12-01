@@ -1,0 +1,34 @@
+# {{doc_label}} {{number}}
+
+{{draft_banner}}
+
+**From:** {{seller_name}}
+{{seller_address}}
+{{seller_email}}
+{{seller_phone}}
+Tax ID: {{seller_tax}}
+Office timezone: {{office_timezone}}
+
+**To:** {{client_name}}
+{{client_address}}
+
+**Currency:** {{currency}}
+**Issue date:** {{issue_date}}
+**{{secondary_label}}:** {{secondary_date}}
+**Reference:** {{reference}}
+
+| # | Description | Qty | Unit price | Amount |
+| --- | --- | --- | ---: | ---: |
+{{lines}}
+
+{{totals}}
+
+**Payment details:** {{payment}}
+
+**Notes:** {{notes}}
+
+{{minor_note}}
+
+## Missing before this can be sent
+
+{{missing}}
