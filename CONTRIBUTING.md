@@ -13,7 +13,7 @@ Thanks for improving these office skills.
 
 - Real CVs, passport numbers, client prices, bank details, or crew lists
 - Secrets, API keys, or `.env` files
-- Wallet addresses. Those stay as placeholders until a maintainer fills `PRICING.md`
+- Extra wallet addresses. The published USDT and Binance Pay details live only in `PRICING.md`, `README.md`, and `README.my.md`, and those three copies must match. Do not invent another address
 - A skill that only works if someone pays. Paid setup is documented in `PRICING.md`. The skill itself stays runnable
 - Casino, gambling, or venue advertising of any kind
 

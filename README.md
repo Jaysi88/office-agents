@@ -87,6 +87,15 @@ Each folder is self-contained: instructions, templates, fictional examples, and,
 
 **Paid, if you want it:** we install the pack, load your FAQ and letterhead, host one agent, or adapt a skill to your forms. Prices are starting points in [PRICING.md](PRICING.md) and can change. The free skills do not require a plan.
 
+USDT only, on the network in the table below. BEP20 and ERC20 share one `0x` address: pick the matching network in your wallet. No NFTs. For a large payment, send a small test first. Confirm the address before you send, then email the transaction hash. Addresses can change; this page is current only on the latest version. Full notes are on the pricing page.
+
+| What you send | Network | Address |
+| --- | --- | --- |
+| USDT | Tron (TRC20) | `TRuMb8F2DRAnAkkJq28e72SwxSaQjGDNth` |
+| USDT | BNB Smart Chain (BEP20) | `0xf8766be6d62f80c7e5f37af4a07f4faca0dac9fe` |
+| USDT | Ethereum (ERC20) | `0xf8766be6d62f80c7e5f37af4a07f4faca0dac9fe` |
+| Binance Pay (Binance app) | Binance app. Name shown: DreamFaith | https://app.binance.com/uni-qr/2VuuSfAT |
+
 ## Your files
 
 The scripts read local files and write a report. They do not upload anything. If you paste a CV or a crew list into a hosted chatbot, that product's terms apply. Do not commit live registers, real CVs, or bank details. The examples use fictional people, `@example.com` addresses, and `DEMO-` document numbers.

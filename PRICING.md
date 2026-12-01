@@ -17,14 +17,19 @@ The free tier is the whole repository. Paying does not unlock a private copy of 
 
 We accept crypto payments (USDT, and others on request).
 
-Wallet addresses are not filled in yet. Do not send funds to a placeholder. Ask by email and wait for a confirmation that names the asset, the network, and the address.
+| What you send | Network | Address |
+| --- | --- | --- |
+| USDT | Tron (TRC20) | `TRuMb8F2DRAnAkkJq28e72SwxSaQjGDNth` |
+| USDT | BNB Smart Chain (BEP20) | `0xf8766be6d62f80c7e5f37af4a07f4faca0dac9fe` |
+| USDT | Ethereum (ERC20) | `0xf8766be6d62f80c7e5f37af4a07f4faca0dac9fe` |
+| Binance Pay (Binance app) | Binance app. Name shown: DreamFaith | https://app.binance.com/uni-qr/2VuuSfAT |
 
-- USDT TRC20: `<USDT_TRC20_ADDRESS_TBD>`
-- USDT ERC20: `<USDT_ERC20_ADDRESS_TBD>`
-- Another asset or network: ask, and we will confirm it in the same way
+Send **USDT only**, and only on the network named in that row. The same `0x` address is used for BNB Smart Chain (BEP20) and Ethereum (ERC20). In your wallet, pick the network that matches the row. A transfer on the wrong network can be lost. Do not send NFTs, and do not send any other token.
 
-Contact: [jay@nextwavefusion.com](mailto:jay@nextwavefusion.com)
+For a large payment, send a small test amount first and wait until we confirm it arrived. After you pay, email [jay@nextwavefusion.com](mailto:jay@nextwavefusion.com) with the transaction hash and the invoice number.
 
-Other payment methods are on request only. Nothing is paid until that email confirms the amount, the currency, and where it goes.
+Confirm the address with us before you send. Addresses can change. This file is the source of truth only when you are reading the latest version of the repository.
+
+Another asset or network: ask by email first, and wait for a reply that names the asset, the network, and the address. Nothing is paid until that reply confirms the amount as well.
 
 [CodeHub](https://codehub.nextwavefusion.com/) is the public page for Next Wave Fusion. X: [@JayTun5](https://x.com/JayTun5).

@@ -8,7 +8,7 @@ Goal: give a stranger a reason to star [Jaysi88/office-agents](https://github.co
 - [ ] Run `python3 scripts/run_tests.py` and `node scripts/validate-skills.mjs` on the merged tree
 - [ ] Click the quickstart clone on a clean machine and confirm the sample report prints
 - [ ] Read `README.md` and `README.my.md` on a phone-width window
-- [ ] Leave the crypto lines as placeholders, or replace them with addresses you control and have confirmed by email. Do not invent an address
+- [ ] Read the payment table in `PRICING.md` and confirm it is the address you still want public. Do not add a second, different address in a post
 - [ ] Record a real GIF only if you are ready to show it. See [media/README.md](media/README.md)
 - [ ] Pin the repository on the GitHub profile when you want it seen
 - [ ] Suggested GitHub About text, if you want to replace the current description. This file does not change the setting:
@@ -113,4 +113,4 @@ English is the source. Post a translation only where the file exists and a perso
 - Buy stars, followers, or installs
 - Invent usage numbers, quotes, or customer names
 - Post into unrelated communities
-- Ship a placeholder wallet address as if it could receive funds
+- Post a payment address that is not the one in the latest `PRICING.md`

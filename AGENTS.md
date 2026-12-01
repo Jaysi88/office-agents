@@ -13,7 +13,7 @@ This repository is a skills pack for small offices, not an application server.
 ## Don't
 
 - Commit live CVs, crew registers, bank details, or secrets
-- Invent prices, tax rates, testimonials, or wallet addresses
+- Invent prices, tax rates, testimonials, or wallet addresses. Change a published address only when the maintainer supplies the new one, and update `PRICING.md`, `README.md`, and `README.my.md` together
 - Treat a sample report as a compliance certificate or a sent invoice
 - Frame the pack as only for one country. English is the source. Translations are optional files
 

@@ -91,6 +91,15 @@ Folder တိုင်းမှာ ညွှန်ကြားချက်၊ te
 
 **အခပေး (မဝယ်လည်း အခမဲ့ skill က အလုပ်လုပ်တယ်)** — FAQ နဲ့ letterhead ထည့်ပေးခြင်း၊ agent တစ်ခု hosting၊ ကိုယ့်ပုံစံအတိုင်း ပြင်ပေးခြင်း။ ဈေးက အစပြုဈေးပါ။ [PRICING.md](PRICING.md)။ ပြောင်းနိုင်ပါတယ်။
 
+USDT ပဲ ပို့ပါ။ အောက်က ဇယားမှာ ရေးထားတဲ့ network ပေါ်မှာပဲ ပို့ပါ။ BEP20 နဲ့ ERC20 က `0x` address အတူတူပါ။ Wallet ထဲမှာ ကိုက်ညီတဲ့ network ကို ရွေးပါ။ NFT မပို့ပါနဲ့။ ပမာဏကြီးရင် အနည်းငယ် အရင်စမ်းပို့ပါ။ မပို့ခင် address ကို ကျွန်ုပ်တို့နဲ့ အတည်ပြုပါ။ ပို့ပြီးရင် transaction hash နဲ့ invoice နံပါတ်ကို email ပို့ပါ။ Address ပြောင်းနိုင်ပါတယ်။ နောက်ဆုံး version နဲ့ ကိုက်မှ ဒီစာမျက်နှာက မှန်ပါတယ်။ အသေးစိတ်က pricing စာမျက်နှာမှာပါ။
+
+| What you send | Network | Address |
+| --- | --- | --- |
+| USDT | Tron (TRC20) | `TRuMb8F2DRAnAkkJq28e72SwxSaQjGDNth` |
+| USDT | BNB Smart Chain (BEP20) | `0xf8766be6d62f80c7e5f37af4a07f4faca0dac9fe` |
+| USDT | Ethereum (ERC20) | `0xf8766be6d62f80c7e5f37af4a07f4faca0dac9fe` |
+| Binance Pay (Binance app) | Binance app. Name shown: DreamFaith | https://app.binance.com/uni-qr/2VuuSfAT |
+
 ## ကိုယ့်ဖိုင်
 
 Script တွေက local ဖိုင်ကို ဖတ်ပြီး report ရေးပါတယ်။ ဘယ်ကိုမှ upload မလုပ်ပါ။ CV ဒါမှမဟုတ် crew list ကို hosted chatbot ထဲ ကူးထည့်ရင် အဲဒီ product ရဲ့ စည်းကမ်းအတိုင်းပါ။ တကယ့် register၊ တကယ့် CV၊ ဘဏ်အကောင့်ကို git ထဲ မထည့်ပါနဲ့။ နမူနာတွေက အမည်အတု၊ `@example.com`၊ `DEMO-` နံပါတ်တွေပါ။
