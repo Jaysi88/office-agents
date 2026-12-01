@@ -1,0 +1,43 @@
+{
+  "role": "Crew coordinator",
+  "employer": "Demo Harbour Office",
+  "threshold": 70,
+  "weights": {"must": 60, "experience": 25, "nice": 15},
+  "experience": {
+    "id": "exp",
+    "text": "Same kind of work as the must-haves, or adjacent office work.",
+    "points": {"full": 25, "partial": 12, "missing": 0}
+  },
+  "must_haves": [
+    {
+      "id": "m1",
+      "text": "At least 2 years arranging crew documents (passports, medicals, seaman books, or joining dates)."
+    },
+    {
+      "id": "m2",
+      "text": "Uses Excel or Google Sheets as part of the daily work, not only a course."
+    },
+    {
+      "id": "m3",
+      "text": "Has written English email to a principal, owner, or client."
+    },
+    {
+      "id": "m4",
+      "text": "Can work Monday to Friday, 09:00-17:00 Europe/London. Full only if the CV states that availability. Partial only if the CV states a partial overlap. Do not infer this from a city or a name."
+    }
+  ],
+  "nice_to_haves": [
+    {
+      "id": "n1",
+      "text": "Works in English and Spanish."
+    },
+    {
+      "id": "n2",
+      "text": "Names basic safety training on the CV, not only passports and medicals."
+    },
+    {
+      "id": "n3",
+      "text": "Has handled hotel-department crew (steward, cook, or purser) for passenger ships."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "legal_name": "",
+  "address": "",
+  "email": "",
+  "phone": "",
+  "tax_id": "",
+  "payment_details": "",
+  "default_currency": "USD",
+  "invoice_terms_days": 14,
+  "timezone": "UTC"
+}

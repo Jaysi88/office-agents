@@ -1,0 +1,11 @@
+{
+  "legal_name": "Demo Harbour Office",
+  "address": "100 Example Quay, Suite 4, Port Demo",
+  "email": "hello@demo-harbour.example",
+  "phone": "+0 000 000 0000",
+  "tax_id": "",
+  "payment_details": "",
+  "default_currency": "USD",
+  "invoice_terms_days": 14,
+  "timezone": "Europe/London"
+}

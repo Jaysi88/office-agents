@@ -1,0 +1,10 @@
+{
+  "name": "office-agents",
+  "private": true,
+  "type": "module",
+  "description": "Free, open-source AI agents for small offices",
+  "scripts": {
+    "validate": "node scripts/validate-skills.mjs",
+    "test": "python3 scripts/run_tests.py"
+  }
+}

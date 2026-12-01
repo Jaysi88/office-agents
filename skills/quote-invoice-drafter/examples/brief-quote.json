@@ -1,0 +1,24 @@
+{
+  "type": "quote",
+  "number": "DRAFT-Q-2026-1201-1",
+  "issue_date": "2026-12-01",
+  "currency": "USD",
+  "valid_days": 14,
+  "client_name": "Sample Line Co.",
+  "client_address": "200 Example Road, Port Demo",
+  "reference": "MV Sample Tide, one port call",
+  "tax_rate_percent": null,
+  "notes": "Fictional demo. These figures are not a real offer.",
+  "lines": [
+    {
+      "description": "Port agency attendance, one call",
+      "qty": "1",
+      "unit_price": "450.00"
+    },
+    {
+      "description": "Crew-change coordination",
+      "qty": "2",
+      "unit_price": "150.00"
+    }
+  ]
+}
