@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{{doc_label}} {{number}}</title>
+  <style>
+    :root { color-scheme: light; }
+    body {
+      margin: 2rem auto;
+      max-width: 42rem;
+      color: #1c1c1c;
+      font: 15px/1.45 "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+    .draft {
+      border: 1px solid #222;
+      padding: 0.7rem 0.8rem;
+      font-weight: 600;
+    }
+    h1 { font-size: 1.45rem; margin: 1rem 0 0.25rem; }
+    .meta, .parties { margin: 0.2rem 0; }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+    th, td { border-bottom: 1px solid #ccc; text-align: left; padding: 0.4rem 0.3rem; vertical-align: top; }
+    .num { text-align: right; white-space: nowrap; }
+    table.totals { width: 20rem; margin-left: auto; }
+    footer { margin-top: 1.5rem; font-size: 0.92rem; }
+  </style>
+</head>
+<body>
+  <p class="draft">{{draft_banner}}</p>
+  <h1>{{doc_label}} {{number}}</h1>
+  <p class="meta">{{seller_name}}<br>{{seller_address}}<br>{{seller_email}} · {{seller_phone}}<br>Tax ID: {{seller_tax}}<br>Office timezone: {{office_timezone}}</p>
+  <p class="parties"><strong>To:</strong> {{client_name}}<br>{{client_address}}</p>
+  <p class="meta"><strong>Currency:</strong> {{currency}}<br><strong>Issue date:</strong> {{issue_date}}<br><strong>{{secondary_label}}:</strong> {{secondary_date}}<br><strong>Reference:</strong> {{reference}}</p>
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">#</th>
+        <th scope="col">Description</th>
+        <th scope="col" class="num">Qty</th>
+        <th scope="col" class="num">Unit price</th>
+        <th scope="col" class="num">Amount</th>
+      </tr>
+    </thead>
+    <tbody>
+{{lines}}
+    </tbody>
+  </table>
+  <table class="totals">
+{{totals}}
+  </table>
+  <footer>
+    <p><strong>Payment details:</strong> {{payment}}</p>
+    <p><strong>Notes:</strong> {{notes}}</p>
+    <p>{{minor_note}}</p>
+    <p><strong>Missing before this can be sent</strong></p>
+    <ul>
+{{missing}}
+    </ul>
+  </footer>
+</body>
+</html>

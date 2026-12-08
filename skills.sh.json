@@ -1,0 +1,16 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Office agents",
+      "description": "Screen CVs, track crew certificates, answer from a FAQ, and draft quotes or invoices.",
+      "skills": [
+        "cv-screener",
+        "crew-cert-tracker",
+        "inquiry-faq-bot",
+        "quote-invoice-drafter"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Invoice DRAFT-INV-2026-1201-1</title>
+  <style>
+    :root { color-scheme: light; }
+    body {
+      margin: 2rem auto;
+      max-width: 42rem;
+      color: #1c1c1c;
+      font: 15px/1.45 "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+    .draft {
+      border: 1px solid #222;
+      padding: 0.7rem 0.8rem;
+      font-weight: 600;
+    }
+    h1 { font-size: 1.45rem; margin: 1rem 0 0.25rem; }
+    .meta, .parties { margin: 0.2rem 0; }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+    th, td { border-bottom: 1px solid #ccc; text-align: left; padding: 0.4rem 0.3rem; vertical-align: top; }
+    .num { text-align: right; white-space: nowrap; }
+    table.totals { width: 20rem; margin-left: auto; }
+    footer { margin-top: 1.5rem; font-size: 0.92rem; }
+  </style>
+</head>
+<body>
+  <p class="draft">DRAFT — not sent. A person must check every figure. This is not a tax invoice until the office assigns a real number and a tax treatment.</p>
+  <h1>Invoice DRAFT-INV-2026-1201-1</h1>
+  <p class="meta">Demo Harbour Office<br>100 Example Quay, Suite 4, Port Demo<br>hello@demo-harbour.example · +0 000 000 0000<br>Tax ID: not set<br>Office timezone: Europe/London</p>
+  <p class="parties"><strong>To:</strong> Sample Line Co.<br>200 Example Road, Port Demo</p>
+  <p class="meta"><strong>Currency:</strong> USD<br><strong>Issue date:</strong> 2026-12-01<br><strong>Due date:</strong> 2026-12-15<br><strong>Reference:</strong> MV Sample Tide, one port call</p>
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">#</th>
+        <th scope="col">Description</th>
+        <th scope="col" class="num">Qty</th>
+        <th scope="col" class="num">Unit price</th>
+        <th scope="col" class="num">Amount</th>
+      </tr>
+    </thead>
+    <tbody>
+<tr><td>1</td><td>Port agency attendance, one call</td><td class="num">1</td><td class="num">450.00</td><td class="num">450.00</td></tr>
+<tr><td>2</td><td>Crew-change coordination</td><td class="num">2</td><td class="num">150.00</td><td class="num">300.00</td></tr>
+    </tbody>
+  </table>
+  <table class="totals">
+<tr><th scope="row">Subtotal</th><td class="num">750.00 USD</td></tr>
+<tr><th scope="row">Tax</th><td class="num">not set — not treated as zero</td></tr>
+<tr><th scope="row">Total before tax</th><td class="num">750.00 USD</td></tr>
+<tr><th scope="row">Total due</th><td class="num">not set</td></tr>
+  </table>
+  <footer>
+    <p><strong>Payment details:</strong> not set</p>
+    <p><strong>Notes:</strong> Fictional demo. These figures are not a real invoice.</p>
+    <p>USD is shown with 2 decimal places. No thousands separators. No currency conversion.</p>
+    <p><strong>Missing before this can be sent</strong></p>
+    <ul>
+<li>Tax rate. Omitted tax is not zero.</li>
+<li>Payment details. Do not invent an account number.</li>
+<li>Seller tax ID.</li>
+    </ul>
+  </footer>
+</body>
+</html>

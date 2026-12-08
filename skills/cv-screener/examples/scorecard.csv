@@ -1,0 +1,25 @@
+candidate_id,candidate_name,requirement_id,result,evidence,cv_file
+alex,Alex Demo,m1,full,Crew coordinator with 4 years arranging joining documents for ratings and stewards.,cvs/alex-demo.md
+alex,Alex Demo,m2,full,"Excel, every working day.",cvs/alex-demo.md
+alex,Alex Demo,m3,full,Emailed principals in English when a joining date changed.,cvs/alex-demo.md
+alex,Alex Demo,m4,full,"Available Monday to Friday, 09:00-17:00 Europe/London.",cvs/alex-demo.md
+alex,Alex Demo,exp,full,Crew coordinator with 4 years arranging joining documents for ratings and stewards.,cvs/alex-demo.md
+alex,Alex Demo,n1,full,"English (working, written email). Spanish (working).",cvs/alex-demo.md
+alex,Alex Demo,n2,partial,Kept an Excel sheet of medicals and seaman books for about 40 fictional crew.,cvs/alex-demo.md
+alex,Alex Demo,n3,full,Arranged document checks for stewards joining passenger ships.,cvs/alex-demo.md
+jordan,Jordan Demo,m1,missing,,cvs/jordan-demo.md
+jordan,Jordan Demo,m2,partial,Typed daily sales rows into Excel during a 3-month internship.,cvs/jordan-demo.md
+jordan,Jordan Demo,m3,partial,"English (intermediate, university coursework).",cvs/jordan-demo.md
+jordan,Jordan Demo,m4,partial,Can overlap Europe/London office hours three days a week.,cvs/jordan-demo.md
+jordan,Jordan Demo,exp,partial,Demo Market Co. — data entry internship — June 2026 to August 2026 (fictional company),cvs/jordan-demo.md
+jordan,Jordan Demo,n1,missing,,cvs/jordan-demo.md
+jordan,Jordan Demo,n2,missing,,cvs/jordan-demo.md
+jordan,Jordan Demo,n3,missing,,cvs/jordan-demo.md
+sam,Sam Rivera,m1,missing,,cvs/sam-rivera.md
+sam,Sam Rivera,m2,full,Used Excel every day for room reservations.,cvs/sam-rivera.md
+sam,Sam Rivera,m3,full,Wrote English email to guests and to the hotel's owning company.,cvs/sam-rivera.md
+sam,Sam Rivera,m4,missing,,cvs/sam-rivera.md
+sam,Sam Rivera,exp,partial,"Front desk supervisor — 2019 to 2025 (fictional shore hotel, not a ship)",cvs/sam-rivera.md
+sam,Sam Rivera,n1,full,"English (fluent). Spanish (working).",cvs/sam-rivera.md
+sam,Sam Rivera,n2,missing,,cvs/sam-rivera.md
+sam,Sam Rivera,n3,missing,,cvs/sam-rivera.md
